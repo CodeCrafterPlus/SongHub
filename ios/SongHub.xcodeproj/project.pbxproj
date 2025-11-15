@@ -9,9 +9,17 @@
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-SongHub.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-SongHub.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		178F4B5E5C78498A8470939D /* DMSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 91C4956631E143CD89DBB05C /* DMSans-SemiBold.ttf */; };
+		1B249156A5C74A9D86FC5A14 /* DMSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CA7F8E0EF3C44CB4A6B17716 /* DMSans-Italic.ttf */; };
+		2651E05754C34350B76C1509 /* DMSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 85FD8822B26449D2BA62A96B /* DMSans-Regular.ttf */; };
+		2915146FD00D481A8136C638 /* DMSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A93DF18633944BBFB560D644 /* DMSans-Light.ttf */; };
+		4D8B946FDD4243BF830E5BE4 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 34DD42C1E1154657B8F22CC0 /* README.md */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8AA4F6342AE54E71B6ADE909 /* DMSans-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9AB5F89A9B5B447D9D4CA8A5 /* DMSans-Thin.ttf */; };
 		B0B9ADBC169370240233F723 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		C963CC8FC3154440B9728682 /* DMSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7F9D9352485B49FA8191469B /* DMSans-Medium.ttf */; };
+		F656B3032A214BF699607F9D /* DMSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C8753842C11C4F4CB3416F90 /* DMSans-Bold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,11 +27,19 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = SongHub/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = SongHub/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = SongHub/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		34DD42C1E1154657B8F22CC0 /* README.md */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = README.md; path = ../assets/fonts/README.md; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-SongHub.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SongHub.debug.xcconfig"; path = "Target Support Files/Pods-SongHub/Pods-SongHub.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-SongHub.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SongHub.release.xcconfig"; path = "Target Support Files/Pods-SongHub/Pods-SongHub.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-SongHub.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-SongHub.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = SongHub/AppDelegate.swift; sourceTree = "<group>"; };
+		7F9D9352485B49FA8191469B /* DMSans-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "DMSans-Medium.ttf"; path = "../assets/fonts/DMSans-Medium.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = SongHub/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		85FD8822B26449D2BA62A96B /* DMSans-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "DMSans-Regular.ttf"; path = "../assets/fonts/DMSans-Regular.ttf"; sourceTree = "<group>"; };
+		91C4956631E143CD89DBB05C /* DMSans-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "DMSans-SemiBold.ttf"; path = "../assets/fonts/DMSans-SemiBold.ttf"; sourceTree = "<group>"; };
+		9AB5F89A9B5B447D9D4CA8A5 /* DMSans-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "DMSans-Thin.ttf"; path = "../assets/fonts/DMSans-Thin.ttf"; sourceTree = "<group>"; };
+		A93DF18633944BBFB560D644 /* DMSans-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "DMSans-Light.ttf"; path = "../assets/fonts/DMSans-Light.ttf"; sourceTree = "<group>"; };
+		C8753842C11C4F4CB3416F90 /* DMSans-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "DMSans-Bold.ttf"; path = "../assets/fonts/DMSans-Bold.ttf"; sourceTree = "<group>"; };
+		CA7F8E0EF3C44CB4A6B17716 /* DMSans-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "DMSans-Italic.ttf"; path = "../assets/fonts/DMSans-Italic.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -75,6 +91,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				CA644FC3E18745E5B86D92BD /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +113,22 @@
 				5709B34CF0A7D63546082F79 /* Pods-SongHub.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		CA644FC3E18745E5B86D92BD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C8753842C11C4F4CB3416F90 /* DMSans-Bold.ttf */,
+				CA7F8E0EF3C44CB4A6B17716 /* DMSans-Italic.ttf */,
+				A93DF18633944BBFB560D644 /* DMSans-Light.ttf */,
+				7F9D9352485B49FA8191469B /* DMSans-Medium.ttf */,
+				85FD8822B26449D2BA62A96B /* DMSans-Regular.ttf */,
+				91C4956631E143CD89DBB05C /* DMSans-SemiBold.ttf */,
+				9AB5F89A9B5B447D9D4CA8A5 /* DMSans-Thin.ttf */,
+				34DD42C1E1154657B8F22CC0 /* README.md */,
+			);
+			name = Resources;
+			path = "";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -161,6 +194,14 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				B0B9ADBC169370240233F723 /* PrivacyInfo.xcprivacy in Resources */,
+				F656B3032A214BF699607F9D /* DMSans-Bold.ttf in Resources */,
+				1B249156A5C74A9D86FC5A14 /* DMSans-Italic.ttf in Resources */,
+				2915146FD00D481A8136C638 /* DMSans-Light.ttf in Resources */,
+				C963CC8FC3154440B9728682 /* DMSans-Medium.ttf in Resources */,
+				2651E05754C34350B76C1509 /* DMSans-Regular.ttf in Resources */,
+				178F4B5E5C78498A8470939D /* DMSans-SemiBold.ttf in Resources */,
+				8AA4F6342AE54E71B6ADE909 /* DMSans-Thin.ttf in Resources */,
+				4D8B946FDD4243BF830E5BE4 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
